@@ -1,0 +1,14 @@
+notion,corpus,sujets_avec_notion,sujets_analyses,frequence_corpus,points_janvier_sur20,points_aout_sur20,references_janvier,references_aout,limite,frequence_pratique
+STP,anciens examens théoriques 2026,2,2,100 %,8,8,Q3,Q5,Occurrences de questions évaluées ; mentions incidentes exclues,non calculable : 0/3 sujets pratiques lus
+VLAN / 802.1Q / inter-VLAN,anciens examens théoriques 2026,2,2,100 %,3,3,Q2,Q1,Famille commune : sujets différents,non calculable : 0/3 sujets pratiques lus
+Adressage dynamique DHCP/SLAAC,anciens examens théoriques 2026,2,2,100 %,3,4,Q4,Q3,Famille regroupée ; ne pas additionner avec ses sous-thèmes,non calculable : 0/3 sujets pratiques lus
+Broadcast L2/L3,anciens examens théoriques 2026,1,2,50 %,3,aucune question dédiée,Q1,aucune question dédiée,Occurrences de questions évaluées ; mentions incidentes exclues,non calculable : 0/3 sujets pratiques lus
+DHCPv4 et relais,anciens examens théoriques 2026,1,2,50 %,3,aucune question dédiée,Q4,aucune question dédiée,Occurrences de questions évaluées ; mentions incidentes exclues,non calculable : 0/3 sujets pratiques lus
+FHRP / HSRP,anciens examens théoriques 2026,1,2,50 %,3,aucune question dédiée,Q5,aucune question dédiée,Occurrences de questions évaluées ; mentions incidentes exclues,non calculable : 0/3 sujets pratiques lus
+EtherChannel,anciens examens théoriques 2026,1,2,50 %,aucune question dédiée,2,aucune question dédiée,Q2,Occurrences de questions évaluées ; mentions incidentes exclues,non calculable : 0/3 sujets pratiques lus
+SLAAC / DHCPv6,anciens examens théoriques 2026,1,2,50 %,aucune question dédiée,4,aucune question dédiée,Q3,Occurrences de questions évaluées ; mentions incidentes exclues,non calculable : 0/3 sujets pratiques lus
+Sécurité MAC,anciens examens théoriques 2026,1,2,50 %,aucune question dédiée,3,aucune question dédiée,Q4,Occurrences de questions évaluées ; mentions incidentes exclues,non calculable : 0/3 sujets pratiques lus
+WLAN,anciens examens théoriques 2026,0,2,0 %,aucune question dédiée,aucune question dédiée,aucune question dédiée,aucune question dédiée,Absent des deux sujets théoriques ; pas une exclusion du programme,non calculable : 0/3 sujets pratiques lus
+ACL imposées,anciens examens théoriques 2026,0,2,0 %,aucune question dédiée,aucune question dédiée,aucune question dédiée,aucune question dédiée,Absent des deux sujets théoriques ; pas une exclusion du programme,non calculable : 0/3 sujets pratiques lus
+NAT imposé,anciens examens théoriques 2026,0,2,0 %,aucune question dédiée,aucune question dédiée,aucune question dédiée,aucune question dédiée,Absent des deux sujets théoriques ; pas une exclusion du programme,non calculable : 0/3 sujets pratiques lus
+Routage dynamique imposé,anciens examens théoriques 2026,0,2,0 %,aucune question dédiée,aucune question dédiée,aucune question dédiée,aucune question dédiée,Absent des deux sujets théoriques ; pas une exclusion du programme,non calculable : 0/3 sujets pratiques lus

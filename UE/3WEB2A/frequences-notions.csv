@@ -1,0 +1,15 @@
+notion,corpus,sujets_avec_notion,sujets_analyses,frequence_corpus,points_bloc_STIB_sur20,points_bloc_Assignment_sur20,limite,reference_STIB,reference_Assignment,frequence_examens_reels
+Persistance,examens_blancs,2,2,100 %,4,3,"Bloc comparable, pas pondération isolée des sous-notions",Q1 p.2,Q1 p.2,non calculable : aucun ancien examen réel
+Liste Thymeleaf,examens_blancs,2,2,100 %,4,4,"Bloc comparable, pas pondération isolée des sous-notions",Q3 p.2-3,Q2 p.2-3,non calculable : aucun ancien examen réel
+Détail Thymeleaf,examens_blancs,2,2,100 %,4,4,"Bloc comparable, pas pondération isolée des sous-notions",Q4 p.3,Q3 p.3-4,non calculable : aucun ancien examen réel
+Formulaire,examens_blancs,2,2,100 %,4,5,"Bloc comparable, pas pondération isolée des sous-notions",Q6 p.3-4,Q5 p.4-5,non calculable : aucun ancien examen réel
+Requête dérivée,examens_blancs,2,2,100 %,1,1,"Bloc comparable, pas pondération isolée des sous-notions",Q2 p.2,Q7 p.5,non calculable : aucun ancien examen réel
+Gestion erreur,examens_blancs,2,2,100 %,1,1,"Bloc comparable, pas pondération isolée des sous-notions",Q5 p.3,Q4 p.4,non calculable : aucun ancien examen réel
+Service JSON,examens_blancs,2,2,100 %,2,2,"Bloc comparable, pas pondération isolée des sous-notions",Q7 p.4,Q6 p.5,non calculable : aucun ancien examen réel
+Traitement d’une collection vide,examens_blancs,2,2,100 %,inconnu,inconnu,Poids inclus dans le bloc Détail ; pas de sous-barème,Q4 p.3,Q3 p.3-4,non calculable : aucun ancien examen réel
+Paramètre de chemin,examens_blancs,2,2,100 %,inconnu,inconnu,Pas de sous-barème,Q7 p.4,Q3 p.3,non calculable : aucun ancien examen réel
+Paramètre de requête pour le détail,examens_blancs,1,2,50 %,inconnu,inconnu,Variante de routage ; ne pas confondre avec paramètres de chemin,Q4 p.3,non demandé,non calculable : aucun ancien examen réel
+Messages de validation du formulaire,examens_blancs,1,2,50 %,inconnu,inconnu,La validation des entités reste demandée dans STIB Q1,Explicitement non exigés en Q6 p.4,Q5 p.5,non calculable : aucun ancien examen réel
+Prévention des références cycliques JSON,examens_blancs,1,2,50 %,inconnu,inconnu,Aucune sous-pondération distincte,Q7 p.4,non demandé,non calculable : aucun ancien examen réel
+Authentification,examens_blancs,0,2,0 %,inconnu,inconnu,"Présente dans l’ECTS ; périmètre à confirmer, pas une exclusion",non demandée,non demandée,non calculable : aucun ancien examen réel
+JPQL ou @Query imposé,examens_blancs,0,2,0 %,inconnu,inconnu,Présent dans le TD09 ; absence des blancs ne signifie pas hors programme,requête dérivée exigée,requête dérivée exigée,non calculable : aucun ancien examen réel

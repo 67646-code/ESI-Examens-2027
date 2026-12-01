@@ -1,0 +1,27 @@
+# Windows — Sélection d'entraînement
+
+Sélection fondée sur le programme actuel et les ateliers, sans ancien sujet disponible. Les activités ci-dessous sont proposées pour la préparation ; **aucune n'a été exécutée sur une machine**. Commencer par une explication orale et un schéma ou une procédure sur papier. Toute manipulation ultérieure par l'agent demandera une autorisation adaptée, notamment pour les changements de sécurité ou les tests.
+
+Les pages sont les positions physiques du PDF, à partir de 1. Les mots « vérifier » et « tester » ci-dessous désignent une observation à savoir expliquer ou une future activité, pas un résultat déjà obtenu.
+
+| Ordre | Source | Production à préparer |
+|---|---|---|
+| 1 | [Introduction](https://poesi.esi-bru.be/mod/resource/view.php?id=1206), PDF 4–31 ; ateliers 1–2 | Dessiner une forêt avec domaines, DC, sites, OU, groupes et utilisateurs ; expliquer le rôle de DNS et l'emplacement des objets |
+| 2 | [AGLP](https://poesi.esi-bru.be/mod/resource/view.php?id=1479), PDF 2–16 ; [atelier 3](https://poesi.esi-bru.be/pluginfile.php/3802/mod_label/intro/atelier-03-3agw1r-2026-2027.pdf), PDF 2–4 | À partir d'une demande d'accès, proposer comptes/groupes/permissions ; distinguer accès local et via partage, héritage et droits effectifs |
+| 3 | [GPO 1](https://poesi.esi-bru.be/mod/resource/view.php?id=1662) ; [atelier 6](https://poesi.esi-bru.be/mod/resource/view.php?id=1663), PDF 2–6 | Déterminer les GPO applicables à un utilisateur et un ordinateur ; résoudre un conflit de paramètres ; expliquer un résultat ou une modélisation de stratégie |
+| 4 | [GPO 2](https://poesi.esi-bru.be/mod/resource/view.php?id=1753) ; [atelier 7](https://poesi.esi-bru.be/mod/resource/view.php?id=1754), PDF 2–9 ; exemples de préparation sur Moodle | Choisir les paramètres adaptés à une restriction, un profil, une redirection, un quota ou une installation ; expliquer les conditions et le résultat attendu |
+| 5 | [Mots de passe et délégation](https://poesi.esi-bru.be/mod/resource/view.php?id=1590) ; [atelier 4](https://poesi.esi-bru.be/pluginfile.php/8305/mod_label/intro/atelier-04-3agw1r-2026-2027.pdf), PDF 2–8 | Comparer GPO et PSO puis décrire une délégation limitée au besoin ; expliquer comment constater la stratégie résultante, sans changer de compte |
+| 6 | [DFS](https://poesi.esi-bru.be/mod/resource/view.php?id=1591) ; [atelier 5](https://poesi.esi-bru.be/pluginfile.php/8305/mod_label/intro/atelier-05-3agw1r-2026-2027.pdf), PDF 1–3 | Dessiner espace de noms, cibles et réplication ; expliquer disponibilité, topologie et observations qui distingueraient accès et réplication |
+| 7 | [DHCP AWA](https://poesi.esi-bru.be/pluginfile.php/9876/mod_label/intro/DHCP-Presentation-AWA.pdf), PDF 6–23 ; [atelier 8](https://poesi.esi-bru.be/pluginfile.php/9876/mod_label/intro/atelier-08-DHCP-3agw1r.pdf), PDF 2–11 | Retracer DORA et le renouvellement ; définir étendue/options/réservation/filtres ; interpréter un bail ou une configuration incohérente ; expliquer le failover |
+| 8 | [DNS](https://poesi.esi-bru.be/pluginfile.php/10029/mod_label/intro/3AGW1R-DNS.pdf) ; [atelier 9](https://poesi.esi-bru.be/pluginfile.php/10029/mod_label/intro/Travaux_Pratiques_DNS_HE2B_ESI.pdf), notamment PDF 10–12 et 14–23 | Expliquer une résolution, les zones et A/CNAME/MX/PTR ; interpréter SOA ; justifier redirecteurs et options DNS transmises par DHCP |
+| 9 | [Atelier 10 DNS secondaire](https://poesi.esi-bru.be/pluginfile.php/10029/mod_label/intro/Atelier%2010-%20DNS_Secondaire_DC2_Sans_AD.pdf), questions PDF 2–5 et réponses PDF 6 | Répondre aux quatre questions avant de consulter les réponses : disponibilité, transferts, zones en fichier/lecture seule et effet de l'expiration SOA. Lire les commandes PowerShell sans les exécuter |
+| 10 | [Atelier 11 IIS/FTP](https://poesi.esi-bru.be/mod/resource/view.php?id=2095), PDF 2–4 | Décrire les relations entre site, nom DNS, en-tête d'hôte, FTP et isolation des utilisateurs ; identifier les dépendances avant toute configuration |
+| 11 | [Support CA](https://poesi.esi-bru.be/mod/resource/view.php?id=2200), notamment PDF 1–9 et questions PDF 10 ; [atelier 12](https://poesi.esi-bru.be/mod/url/view.php?id=2129) | Expliquer clés/signature, certificat, CA, chaîne de confiance, types de CA et relation IIS/HTTPS ; répondre aux questions de révision sans créer de PKI |
+
+Pour chaque tâche, préparer quatre éléments : besoin, mécanisme, configuration envisagée et observation qui permettrait de contrôler le résultat. Cette méthode soutient oral et pratique sans supposer la forme exacte du sujet.
+
+Ne pas assimiler la maîtrise d'un assistant graphique à la compréhension du service. Savoir également lire les paramètres des commandes présentes dans les supports et expliquer pourquoi une configuration échouerait. Les captures ou commandes anciennes doivent être confrontées à l'environnement et aux consignes actuelles avant une éventuelle exécution.
+
+Les scénarios de pannes, commandes, VM et configurations ne sont pas exécutés pendant cette mission de collecte. Aucune donnée réelle d'autres étudiants n'est requise pour préparer les raisonnements.
+
+Précisions utilisateur du 1er décembre : notes personnelles autorisées ; cours terminé et Moodle exhaustif. Préparer un index personnel court des notions, dépendances et procédures des supports communs/AWA ; ne pas ajouter un cours AWS/WSUS/sauvegarde à partir des seules mentions du planning provisoire. Aucun document n’a été déposé sur un réseau externe.

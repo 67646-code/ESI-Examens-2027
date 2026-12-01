@@ -1,0 +1,7 @@
+# Documents pédagogiques bruts, extractions et contexte de session : local uniquement.
+/collecte-locale/
+/.playwright-mcp/
+/.agents/
+/.codex/
+/.aws/
+__pycache__/
