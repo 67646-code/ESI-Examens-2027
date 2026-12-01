@@ -41,7 +41,7 @@ Physique et OMA partagent RC, impédances et Bode : réutiliser les raisonnement
 
 ## Contenu proposé pour GitHub
 
-Dépôt **privé** créé : [ESI-Examens-2027](https://github.com/67646-code/ESI-Examens-2027). Le [manifeste](MANIFESTE-DEPOT.csv) énumère les fichiers proposés, avec leur taille et leur SHA-256, sauf sa propre ligne laissée sans autoempreinte. Il décrit les 43 fichiers validés pour la publication ; les empreintes doivent être actualisées si des fichiers changent.
+Dépôt **privé** créé : [ESI-Examens-2027](https://github.com/67646-code/ESI-Examens-2027). Le [manifeste](MANIFESTE-DEPOT.csv) énumère les fichiers proposés, avec leur taille et leur SHA-256, sauf sa propre ligne laissée sans autoempreinte. Il décrit les 43 fichiers validés pour la publication ; ces empreintes décrivent uniquement la collecte initiale et ne contrôlent pas les fichiers modifiés après la réconciliation Gmail. Un nouveau manifeste distinct serait nécessaire pour contrôler la version révisée.
 
 | Retenu | Raison |
 |---|---|
