@@ -1,12 +1,12 @@
 # 3DEV3A — Développement III
 
-**Analyse validée par l’utilisateur le 1er décembre 2026 : matière terminée, toutes les consignes en ligne, aucune consigne supplémentaire signalée.** JDK est l’enseignant observé auparavant pour C222 ; le calendrier de défense actuel indique également JDK pour ce groupe. Sources communes et dossier JDK inspectés, sans consulter de notes d’étudiants.
+**Analyse validée par l’utilisateur le 1er décembre 2026 : matière terminée, toutes les consignes en ligne, consignes particulières JDK complétées ensuite via Gmail.** JDK est l’enseignant observé auparavant pour C222 ; le calendrier de défense actuel indique également JDK pour ce groupe. Sources communes et dossier JDK inspectés, sans consulter de notes d’étudiants.
 
 ## Modalités actuelles
 
 L’[ECTS 2026–2027](https://ects.esi-bru.be/online/cours/ac2627_3dev3a_3dev3a.html) annonce 4 ECTS, 48 h de laboratoire, sans prérequis ni corequis officiel. En première session : **30 % de contrôle continu, 70 % en session**, présentation et défense des exercices et du projet. En seconde session : écrit-oral-machine **100 %**.
 
-Le document [Organisation et consignes](https://poesi.esi-bru.be/mod/resource/view.php?id=257), version du **13 septembre 2026**, précise pour janvier : **oral-machine**, présentation, défense et **modifications** des travaux. La participation est conditionnée à la remise de l’entièreté du projet fonctionnel ; réussir suppose aussi de défendre la partie continue et le projet. Les consignes particulières de l’enseignant peuvent compléter les règles communes.
+Le document [Organisation et consignes](https://poesi.esi-bru.be/mod/resource/view.php?id=257), version du **13 septembre 2026**, précise pour janvier : **oral-machine**, présentation, défense et **modifications** des travaux. La participation est conditionnée à la remise de l’entièreté du projet fonctionnel ; réussir suppose de défendre le projet et les travaux continus non dispensés par JDK ; voir les validations anticipées ci-dessous. Les consignes particulières de l’enseignant peuvent compléter les règles communes.
 
 Le minimum demandé pendant la défense est de pouvoir :
 
@@ -16,10 +16,18 @@ Le minimum demandé pendant la défense est de pouvoir :
 
 Le document précise que ces minima ne garantissent pas la réussite, mais que leur absence entraîne un échec sévère. Le droit aux notes, à Internet ou à une aide-mémoire n’est pas établi par les documents inspectés : ne pas reprendre les conditions d’une autre UE.
 
+## Consignes particulières de JDK (complément Gmail, 1er décembre)
+
+Les annonces [ASCII 3 du 14 novembre](https://poesi.esi-bru.be/mod/forum/discuss.php?d=99#p105) et [Météo 3 du 21 novembre](https://poesi.esi-bru.be/mod/forum/discuss.php?d=113#p119) précisent que la validation du continu permet de se concentrer sur Quoridor ; JDK indique explicitement qu'ASCII validé ne sera plus repris à l'examen. Pour Météo, la validation permet également de laisser le travail derrière soi. Sans validation finale, il annonce une forte probabilité d'interrogation sur toute ligne de tout commit, y compris le code généré par IA. Le plafond de note peut évoluer selon l'historique Git. La remise seule ne vaut pas validation.
+
+Priorité P0 immédiate : relire les retours ISSUES/TODO, corriger ASCII/Météo, comprendre les patterns et demander une relecture/validation en cours. L'utilisateur précise le 1er décembre que la remise se fait uniquement pendant un cours. Objectifs personnels : Météo le **4 décembre si possible**, ASCII et Météo remis **au plus tard le 10 décembre** avec demande de validation. Ces cibles ne sont pas des échéances officielles et aucune validation personnelle n'est acquise.
+
 ## Dates utiles
 
 | Échéance | Constat | Limite |
 |---|---|---|
+| Météo : remise anticipée | **Vendredi 4 décembre 2026** | Cible personnelle si le cours le permet |
+| ASCII et Météo : remise et demande de validation | **Jeudi 10 décembre 2026 au plus tard** | Cible personnelle ; remise en cours uniquement, validation à obtenir |
 | Remise du projet et des travaux | **Lundi 4 janvier 2027, 8 h 30** | Date butoir du sujet Quoridor, PDF p. 2 ; utilisateur : toutes les consignes sont en ligne, aucune supplémentaire signalée |
 | Défenses C222 | **Mardi 19 janvier 2027, 9 h–18 h, salle 203, JDK** | Événement 1589 du calendrier ; plage collective, pas une durée individuelle de neuf heures |
 
@@ -61,7 +69,7 @@ L’entraînement repose donc sur **les compétences explicitement demandées pe
 
 ## Priorités proposées
 
-P0–P3 est un ordre de travail, pas une probabilité ni un sous-barème. L’utilisateur confirme la matière terminée et toutes les consignes en ligne ; aucune adaptation supplémentaire n’a été signalée.
+P0–P3 est un ordre de travail, pas une probabilité ni un sous-barème. L’utilisateur confirme la matière terminée et toutes les consignes en ligne ; les consignes JDK retrouvées dans Gmail précisent les validations anticipées.
 
 | Niveau | Compétence à préparer | Fondement |
 |---|---|---|
@@ -71,7 +79,7 @@ P0–P3 est un ordre de travail, pas une probabilité ni un sous-barème. L’ut
 | P0 | Command, historique, annulation et réexécution ; séparation avec le métier | Critère minimum Command ; ASCII 3 ; projet §3.3 |
 | P0 | JavaFX : structure de la scène, composants, événements et modification simple de l’interface | Grille p. 3 ; chap. JavaFX et projet §3.5 |
 | P0 | Comprendre les tests du modèle : contrat vérifié, préparation, résultat attendu et limites | Exigence de grille/projet ; ce classement n’autorise pas leur exécution par l’agent |
-| P1 | Composite et groupes de formes, regex et groupes capturants | Travaux ASCII 2–3, inclus dans la partie continue à défendre |
+| P1 | Composite et groupes de formes, regex et groupes capturants | Travaux ASCII 2–3 ; à défendre si non validés par JDK |
 | P1 | OO/UML, interfaces, polymorphisme, génériques, lambdas et exceptions employés dans les travaux | Organisation, ECTS, onze séances théoriques ; toutes les réponses théoriques sont demandées dans le dépôt |
 | P1 | Strategy et joueur aléatoire valide ; expliquer l’objectif et la responsabilité de la stratégie | Projet §3.4 ; logique automatique de base requise |
 | P1 | Anglais du code/documentation/commits, Maven standard, Javadoc publique et structure du dépôt | Organisation p. 1–2, grille p. 1–2 ; pas de version Java/Maven ajoutée à partir d’une supposition |
@@ -102,4 +110,4 @@ Le [fichier de commandes ASCII de JDK](https://poesi.esi-bru.be/pluginfile.php/9
 
 Aucun projet personnel ou dépôt de remise modifié ; aucune compilation, application, commande ASCII, test ou benchmark exécuté. Les consignes Maven, Git, remises et tests des documents restent des exigences pédagogiques, sans exécution par l’agent. Aucune publication.
 
-L’utilisateur confirme le **1er décembre 2026** que la matière est terminée, que tout est en ligne et valide l’analyse. Aucune consigne supplémentaire ni exclusion particulière n’a été nommée. Les limites documentaires sur la documentation autorisée et le créneau individuel subsistent sans bloquer la suite ; ne pas redemander les confirmations acquises. Passage à **3OMA1RI — Outils mathématiques appliqués** dans le rythme convenu.
+L’utilisateur confirme le **1er décembre 2026** que la matière est terminée, que tout est en ligne et valide l’analyse. Les consignes complémentaires JDK sont désormais documentées ci-dessus ; aucune autre exclusion générale n’est établie. Les limites documentaires sur la documentation autorisée et le créneau individuel subsistent sans bloquer la suite ; ne pas redemander les confirmations acquises. Passage à **3OMA1RI — Outils mathématiques appliqués** dans le rythme convenu.
