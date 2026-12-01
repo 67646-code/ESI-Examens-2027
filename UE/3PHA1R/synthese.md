@@ -8,11 +8,17 @@ La [fiche ECTS d’activité 2026–2027](https://ects.esi-bru.be/online/cours/a
 
 **Aucun événement Physique/3PHA1R repéré dans le [calendrier de janvier consulté](https://poesi.esi-bru.be/calendar/view.php?view=month&time=1798758000).** C’est compatible avec le contrôle continu annoncé, sans prouver à lui seul l’absence de toute épreuve ou convocation. Ne pas attribuer une date de janvier à cette UE.
 
-Le [cours Moodle](https://poesi.esi-bru.be/course/view.php?id=34) affiche une première évaluation dans les semaines d’octobre, puis préparation et **« Évaluation 2 » dans la section du 7 au 11 décembre 2026**. La section du 14 au 19 décembre, dépliée, ne contient pas de document supplémentaire. Le plan PDF est **provisoire** et prévoit deux évaluations théoriques/pratiques : il ne fixe pas une date C222 précise. La répartition des points entre évaluations, la durée actuelle et les documents/outils autorisés ne sont pas établis dans les sources consultées.
+Le [cours Moodle](https://poesi.esi-bru.be/course/view.php?id=34) affiche une première évaluation dans les semaines d’octobre, puis préparation et **« Évaluation 2 » dans la section du 7 au 11 décembre 2026**. La section du 14 au 19 décembre ne contenait pas de document supplémentaire lors de la collecte initiale ; une annonce ultérieure précise le rattrapage de l'évaluation 1 pour absents justifiés uniquement. Le plan PDF est **provisoire** et prévoit deux évaluations théoriques/pratiques : il ne fixe pas une date C222 précise. La répartition des points entre évaluations, la durée actuelle et les documents/outils autorisés ne sont pas établis dans les sources consultées.
 
 L’exemple pratique publié indique 30 minutes et une tentative, mais il est daté 2025–2026 et présenté comme exemple : **ne pas appliquer automatiquement ces règles à l’évaluation 2 actuelle**. Les questionnaires et rendez-vous Moodle n’ont pas été ouverts.
 
 **Précision utilisateur : évaluation la semaine prochaine, matière depuis début novembre, après l’évaluation 1.** Rapporté au 1er décembre, cela correspond à la semaine du **7 décembre 2026**, sans jour ni heure individuels confirmés. Priorité aux signaux, à l’oscilloscope/générateur, au condensateur et aux filtres RC, au mini-projet et aux applications réseau abordées depuis novembre. Les labos 1–3 et l’exemple pratique 1 servent de rappels préalables, sans les réintroduire comme chapitres annoncés de l’évaluation 2. La durée, les documents/outils autorisés et la répartition des points restent non établis ; la validation ne les précise pas.
+
+## Annonces officielles du 1er décembre
+
+- [BIS, évaluation 2](https://poesi.esi-bru.be/mod/forum/discuss.php?d=133#p140) confirme la semaine du 7 décembre sauf indication contraire de l'enseignant ; le jour précis, le barème et la durée restent inconnus.
+- [Accès libre au laboratoire](https://poesi.esi-bru.be/mod/forum/discuss.php?d=135#p142) du 2 au 11 décembre, 12 h 45–13 h 30, pour s'entraîner ; pas de remédiation encadrée.
+- [Récupération évaluation 1](https://poesi.esi-bru.be/mod/forum/discuss.php?d=134#p141) semaine du 14 décembre uniquement pour les absents justifiés.
 
 ## Corpus d’évaluation disponible
 
@@ -59,6 +65,6 @@ Le parcours [d’entraînement](entrainement.md) propose des tâches à réalise
 
 ## Collecte et validation
 
-**28 fichiers : 20 PDF et 8 XLSX, 53 657 505 octets ; 26 empreintes distinctes, deux groupes de doublons conservés.** Les huit alternatives ODS sont repérées sans téléchargement supplémentaire. Inventaire SHA-256, sources, textes et notices dans `collecte-locale/3PHA1R/`, exclu de Git. Dossier BIS consulté et vide ; JLC/BMO seulement repérés. Aucun forum, résultat, rendez-vous, tentative ou donnée étudiante collecté. Aucun programme, test, benchmark ou simulation lancé.
+**28 fichiers : 20 PDF et 8 XLSX, 53 657 505 octets ; 26 empreintes distinctes, deux groupes de doublons conservés.** Les huit alternatives ODS sont repérées sans téléchargement supplémentaire. Inventaire SHA-256, sources, textes et notices dans `collecte-locale/3PHA1R/`, exclu de Git. Dossier BIS consulté et vide ; JLC/BMO seulement repérés. Aucun forum parcouru directement lors de la collecte initiale ; annonces BIS retrouvées ensuite via Gmail. Aucun résultat, rendez-vous, tentative ou donnée étudiante collecté. Aucun programme, test, benchmark ou simulation lancé.
 
 L’utilisateur confirme le dernier TD restant, l’évaluation la semaine prochaine sur la matière depuis début novembre (après l’évaluation 1), et valide l’analyse. Ces confirmations sont acquises. Le jour/heure précis, la durée et les documents autorisés restent inconnus sans bloquer la revue transversale. Aucun numéro de TD ou sous-barème supplémentaire n’est déduit.
