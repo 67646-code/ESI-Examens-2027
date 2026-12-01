@@ -1,6 +1,12 @@
 # Priorités et contenu proposé pour le dépôt privé
 
-Les neuf UE ont une première analyse. Les validations sont acquises, avec une réserve pour Réseaux : seule la théorie est analysée, les trois anciens pratiques restent à lire. **L’échéance immédiate est la physique, semaine du 7 décembre 2026**, sur la matière depuis début novembre après l’évaluation 1, selon la confirmation utilisateur du 1er décembre. Le dernier TD de physique et le dernier TD d’OMA restent à faire, sans numéro confirmé.
+Les neuf UE ont une première analyse. Les validations sont acquises, avec une réserve pour Réseaux : seule la théorie est analysée, les trois anciens pratiques restent à lire. **L’échéance immédiate est la physique, semaine du 7 décembre 2026**, sur la matière depuis début novembre après l’évaluation 1, selon la confirmation utilisateur du 1er décembre ; la semaine est également confirmée par BIS sauf consigne contraire. Le dernier TD de physique et le dernier TD d’OMA restent à faire, sans numéro confirmé.
+
+## Complément de décembre — priorité DEV3
+
+Les [annonces des enseignants](ANNONCES-ENSEIGNANTS.md) complètent la collecte initiale. La validation ASCII/Météo par JDK réduit le périmètre de défense ; sans validation, interrogations possibles sur tout l'historique Git. Objectifs personnels : Météo le 4 décembre si possible, ASCII et Météo au plus tard le 10 décembre, remise exclusivement en cours ; demander validation, sans la supposer acquise. Cette priorité s'ajoute à PHA et TRE, sans décaler la remise officielle Quoridor du 4 janvier.
+
+EXP2 : révision le 8 décembre (12 h 45–13 h 45, 004), documents préparatoires annoncés pour la fin de semaine. OMA : oral avec deux questions tirées au hasard, théorie 33/100 et exercices Python 66/100, dépôt Python à alimenter. PHA : laboratoire ouvert du 2 au 11 décembre sur le temps de midi ; semaine du 7 décembre confirmée pour l'évaluation 2. TRE : final pratique pendant le labo de cette même semaine, à l'école uniquement.
 
 ## Ordre de préparation
 
@@ -25,7 +31,7 @@ Physique et OMA partagent RC, impédances et Bode : réutiliser les raisonnement
 
 | Complément | Conséquence pratique | Suite utile |
 |---|---|---|
-| Signaux EXP2 annoncés pour la semaine suivante | Programme confirmé mais support dédié absent à la collecte | Ajouter le support après sa publication, sans recommencer les autres chapitres |
+| Signaux EXP2 annoncés pour la semaine suivante et documents préparatoires annoncés par NVS | Programme confirmé mais support dédié absent à la collecte | Ajouter le support signaux et les documents préparatoires après publication, sans recommencer les autres chapitres |
 | Trois pratiques Réseaux au format PKA non lus | La préparation pratique reste partielle malgré la validation théorique | Les lire avec un moyen adapté si disponible ; aucune installation ni simulation autorisée par la seule collecte |
 | Dernier TD Physique et OMA | Le dernier état du cours reste à intégrer | Mettre à jour après la séance ; ne pas supposer qu’un document publié a déjà été traité |
 | Physique : applications réseau peu documentées | Le périmètre depuis novembre est confirmé, mais pas une liste exhaustive de notions traitées | Compléter avec les explications réellement vues ; ne pas exclure un thème ECTS pour absence de PDF |
