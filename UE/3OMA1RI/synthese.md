@@ -20,6 +20,10 @@ La [fiche ECTS d’activité](https://ects.esi-bru.be/online/cours/ac2627_3oma1r
 
 Le lien Moodle pointe bien vers l’activité `ac2627` ; ces incohérences ne proviennent donc pas du choix d’une fiche d’une autre année. **L’utilisateur confirme des modalités identiques à cette fiche : oral + machine, 33/100 théorie et 66/100 laboratoire, conservés sans normalisation.** Le total de 99/100 et les mentions calendaires incohérentes restent signalés. Les documents autorisés ne sont pas précisés par cette fiche ; aucune autorisation n’est déduite. Aucun barème par chapitre n’a été trouvé.
 
+## Précision officielle de CLG — annonce du 3 novembre
+
+L'[annonce « Au sujet des TDs »](https://poesi.esi-bru.be/mod/forum/discuss.php?d=83#p89), retrouvée dans Gmail HE2B le 1er décembre, confirme explicitement janvier et seconde session, avec **deux questions tirées au hasard** : théorie du cours et des labos (33/100), exercices Python (66/100). Le dépôt Python attribué doit être alimenté avec les codes des cours, labos et exercices. Comprendre et expliquer les codes est indispensable. Le total 99/100 reste inchangé ; ni une autorisation générale de notes ni l'accès Internet ne sont établis.
+
 ## Corpus et limites statistiques
 
 **Aucun ancien sujet ou corrigé d’examen identifié** dans la page du cours et les inventaires de dossiers inspectés. `analyse-examens.csv` contient seulement l’en-tête ; les fréquences sont **non calculables**, pas 0 %. Les TD, codes et annotations ne sont pas assimilés à des examens passés.
@@ -34,7 +38,7 @@ La préparation repose sur :
 - **TD4 Fourier**, version 29 novembre 2026, 15 pages ;
 - les codes communs et BSC, lus statiquement de façon ciblée, ainsi que l’image fournie pour Fourier 2D.
 
-Les dossiers CLG/NRI ont seulement été inventoriés : un fichier Python et un ZIP TD1, non téléchargés. La page « Questions CLG » est repérée mais non ouverte ; elle n’est ni attribuée à BSC ni présentée comme une banque d’anciens examens. Aucun forum, résultat ou travail d’autre étudiant consulté.
+Les dossiers CLG/NRI ont seulement été inventoriés : un fichier Python et un ZIP TD1, non téléchargés. La page « Questions CLG » est repérée mais non ouverte ; elle n’est ni attribuée à BSC ni présentée comme une banque d’anciens examens. Aucun forum parcouru directement lors de la collecte initiale ; annonce CLG retrouvée ensuite par Gmail. Aucun résultat ou travail d’autre étudiant consulté.
 
 ## Priorités de préparation
 
