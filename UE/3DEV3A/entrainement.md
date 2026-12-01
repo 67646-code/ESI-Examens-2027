@@ -62,6 +62,10 @@ Relire le **sujet du projet**, §2, et expliquer comment le modèle représente 
 
 Le projet conseille un parcours de graphe pour l’existence d’un chemin. Expliquer le raisonnement et ses données sans recopier une solution complète. Les niveaux de stratégie plus intelligents viennent après les objectifs de base selon le sujet ; le jeu jouable, l’architecture et l’explication du code restent prioritaires.
 
+## Priorité immédiate : validation du continu
+
+Selon [JDK, ASCII 3](https://poesi.esi-bru.be/mod/forum/discuss.php?d=99#p105) et [JDK, Météo 3](https://poesi.esi-bru.be/mod/forum/discuss.php?d=113#p119), faire valider les versions finales réduit la charge de défense ; sans validation, préparer des questions sur tous les commits. Reprendre les ISSUES/TODO, les patterns et la structure Git/Maven ; pouvoir expliquer son propre code et les scénarios. La remise ne garantit pas la validation. Objectifs personnels : Météo dès le 4 décembre si possible ; ASCII et Météo au plus tard le 10 décembre, pendant un cours uniquement. Une fois la validation effective confirmée, réorienter la préparation vers Quoridor.
+
 ## Préparation des travaux et documents
 
 La grille demande toutes les réponses théoriques, les exercices et le projet. Préparer une carte courte des fonctionnalités vers les classes/méthodes pour s’entraîner à les retrouver ; ne pas supposer que cette carte sera autorisée pendant l’examen. Préparer aussi une explication d’un test important du modèle, de la structure Maven et de la documentation publique.
