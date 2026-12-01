@@ -36,7 +36,7 @@ Annonces JDK, applicables à son groupe :
 - [Feedback du 7 novembre](https://poesi.esi-bru.be/mod/forum/discuss.php?d=89#p95) : traiter les ISSUES/TODO, ne pas conserver d'anciens ISSUES non traités lors des remises, comprendre les scénarios de test et le fonctionnement console ; un UML minimal du projet a été annoncé pour la séance suivante.
 - [Météo 1, 25 octobre](https://poesi.esi-bru.be/mod/forum/discuss.php?d=79#p82) : l'IA ne se substitue pas aux acquis ; être capable de justifier personnellement le code.
 
-**Action proposée** : vérifier l'état personnel des validations ASCII/Météo et solliciter les relectures nécessaires avant la session si possible ; travailler Quoridor en parallèle (remise du 4 janvier déjà dans le suivi). Aucun état individuel ni note n'a été vérifié ici.
+**Objectifs personnels fixés le 1er décembre** : Météo le 4 décembre si possible, ASCII et Météo au plus tard le 10 décembre, remise exclusivement pendant un cours selon l'utilisateur. Solliciter la validation JDK ; la remise seule ne la garantit pas. Ces dates ne sont pas des échéances officielles. Vérifier l'état personnel des validations ASCII/Météo ; travailler Quoridor en parallèle (remise du 4 janvier déjà dans le suivi). Aucun état individuel ni note n'a été vérifié ici.
 
 ### [WEB2](UE/3WEB2A/synthese.md)
 [Annonce de l'équipe du 23 novembre](https://poesi.esi-bru.be/mod/forum/discuss.php?d=116#p122) :
@@ -55,4 +55,4 @@ Complément secondaire d'un autre enseignant (R. Absil), pas une nouvelle consig
 ## Périmètre et limites
 Recherche ciblée dans Gmail HE2B sur la période du 1er septembre au 1er décembre, par mots-clés d'examen et codes des neuf UE. Exclusion des messages d'autres groupes (C212, C122, C312, C231, C311, etc.), des annonces expirées, des échanges individuels sans intérêt pour la session et des résultats d'autres étudiants. Aucun complément de session DON2 identifié dans les résultats consultés. Aucun changement de date des examens de janvier établi par ces courriels. Le calendrier et les synthèses d'origine restent valables sous réserve des nouvelles annonces ; ce document complète leurs limites.
 
-Aucun test, benchmark, simulation, tentative d'examen ou modification Gmail/agenda/second cerveau réalisé.
+Aucun test, benchmark, simulation, tentative d'examen ou modification Gmail/Google Agenda réalisé. Les échéances ont ensuite été consignées dans le second cerveau à la demande de l'utilisateur.
