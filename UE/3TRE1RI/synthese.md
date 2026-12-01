@@ -18,6 +18,8 @@ L'[ECTS 2026–2027](https://ects.esi-bru.be/online/cours/ac2627_3tre1ri_3tre1ri
 
 Les quatre lignes du continu composent les 40 %, elles ne s'y ajoutent pas. En seconde session : théorie 50 %, pratique 50 %, sans reprise du contrôle continu. Les finaux NetAcad hors session sont distincts des examens de l'UE en janvier.
 
+**Finals NetAcad de décembre (distincts de janvier)** : [PBT, 1er décembre](https://poesi.esi-bru.be/mod/forum/discuss.php?d=132#p138) confirme le final théorique pendant le labo de la semaine du 30 novembre et l'activité Packet Tracer finale pendant le labo de la semaine du 7 décembre, uniquement à l'école. Ne pas lancer les finals à domicile ; le blanc Practice est autorisé pour s'entraîner. [AWA, 29 novembre](https://poesi.esi-bru.be/mod/forum/discuss.php?d=128#p134) rappelle que l'enquête de fin de cours débloque le final théorique. Jour individuel du final pratique non établi ; objectif personnel : être prêt le 8 décembre.
+
 En session : **sans Internet et sans notes**. Matériel d'écriture pour la théorie ; uniquement l'aide de Packet Tracer pour la pratique. Le document autorise aussi latte et fluide correcteur dans sa précision sur le matériel d'écriture. Ces conditions sont documentées, pas déduites des consignes Windows.
 
 [Calendrier](https://poesi.esi-bru.be/calendar/view.php?view=month&time=1798758000), événement 1593 : **mardi 12 janvier 2027, 13 h 45–16 h 45**. Les sujets théoriques 2026 indiquent trois heures pour l'ensemble théorie + pratique, à répartir par l'étudiant. Horaire actuel à revérifier avant l'épreuve.
