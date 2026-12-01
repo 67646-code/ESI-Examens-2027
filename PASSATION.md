@@ -2,6 +2,12 @@
 
 État au **1er décembre 2026**. Dossier : `/home/ben/Projects/ESI-Examens-2027`.
 
+## Mise à jour après consultation de Gmail HE2B — 1er décembre 2026
+
+Lire [ANNONCES-ENSEIGNANTS.md](ANNONCES-ENSEIGNANTS.md) et les synthèses réconciliées. Les annonces de JDK précisent que la validation anticipée du continu allège la défense (ASCII validé non repris ; Météo validé pour se concentrer sur le projet). Sans validation finale, questions possibles sur tout l'historique Git. L'utilisateur indique que la remise se fait uniquement en cours : Météo le 4 décembre si possible, ASCII et Météo au plus tard le 10 décembre, objectifs personnels avec validation à demander. Le second cerveau a été mis à jour à sa demande. La remise officielle Quoridor du 4 janvier reste inchangée.
+
+CLG confirme deux questions OMAT tirées au hasard (théorie 33/100 et exercices Python 66/100), dépôt Python à alimenter ; NVS annonce révision le 8 décembre, 12 h 45–13 h 45 en 004 et documents préparatoires fin de semaine ; BIS confirme semaine du 7 décembre et accès libre labo du 2 au 11 ; PBT confirme finals NetAcad uniquement en cours, pratique semaine du 7 décembre. WEB2 : Git bloqué. Ces faits priment sur les formulations plus anciennes d'incertitude ; aucun changement de barème historique. Le manifeste initial de 43 fichiers reste un instantané de la collecte initiale, non un contrôle des fichiers révisés.
+
 ## Point de reprise
 
 **L’utilisateur a validé Physique : dernier TD restant, évaluation la semaine prochaine sur la matière depuis début novembre après l’évaluation 1. OMA validé auparavant : dernier TD restant, modalités identiques à ECTS. La revue transversale et le contenu proposé pour le dépôt privé sont prêts dans REVUE.md et MANIFESTE-DEPOT.csv ; contenu et exclusions désormais validés par l’utilisateur. Calendrier présent dans SUIVI.md et lié directement depuis README.md. L’utilisateur a ensuite explicitement autorisé la publication et demandé l’adresse du dépôt.** Les confirmations DON2, ALG3 et antérieures restent acquises. Ne pas redemander les validations obtenues.
@@ -25,7 +31,7 @@ Constituer à terme un dépôt GitHub **privé**, nommé exactement `ESI-Examens
 - Préserver les changements de l’utilisateur et les sources ; aucun tri destructif.
 - **Un cours à la fois**, puis questions et validation avant le suivant.
 - Le plan et la structure ont déjà été présentés puis validés avant la collecte. L’utilisateur a ensuite autorisé les téléchargements dans un dossier, à trier après.
-- Avant GitHub, présenter le contenu retenu et les exclusions pour validation. Aucune validation finale de publication n’a été donnée.
+- Avant GitHub, présenter le contenu retenu et les exclusions pour validation. La validation finale de publication des 43 fichiers initiaux a depuis été donnée.
 
 Précision déterminante : les dossiers Moodle portant des acronymes sont généralement ceux des professeurs. Privilégier **supports communs et enseignants de l’utilisateur**. Les dossiers d’autres enseignants sont secondaires ; ne pas écarter un support commun simplement parce qu’il est signé par quelqu’un d’autre.
 
@@ -75,7 +81,7 @@ Des doublons et traces Playwright existent dans `/home/ben/Projects/.playwright-
 - [Grille ECTS 2026–2027](https://ects.esi-bru.be/online/grilles/ac2627_ttsr.html)
 - [Horaire C222](https://horaires.esi-bru.be/?type=groupes&ressource=C222)
 
-Les enseignants ont été observés sur la semaine du **16–21 novembre 2026**, sans garantie annuelle. Les cours/horaire/ECTS étaient accessibles dans Playwright. À la reprise ALG3, la session poÉSI avait expiré ; l’utilisateur s’est reconnecté lui-même, sans transmettre de secret. Les forums d’annonces n’ont pas été parcourus. Pour toute reprise ultérieure, lister les onglets et reconnaître leurs URL ; ne pas réutiliser les anciens indices ou références d’élément.
+Les enseignants ont été observés sur la semaine du **16–21 novembre 2026**, sans garantie annuelle. Les cours/horaire/ECTS étaient accessibles dans Playwright. À la reprise ALG3, la session poÉSI avait expiré ; l’utilisateur s’est reconnecté lui-même, sans transmettre de secret. Les forums d’annonces n’ont pas été parcourus directement lors de la collecte initiale ; les annonces pertinentes ont ensuite été retrouvées via Gmail HE2B. Pour toute reprise ultérieure, lister les onglets et reconnaître leurs URL ; ne pas réutiliser les anciens indices ou références d’élément.
 
 Les pages ECTS générales et d’activité sont distinctes : le lien d’activité donne les acquis et modalités détaillés. Les URL précises de chaque constat sont dans les synthèses et le catalogue.
 
@@ -214,7 +220,7 @@ Limites rencontrées, pour éviter de les redécouvrir : import dynamique Node `
 
 1. **Dépôt privé** : contenu, exclusions et publication explicitement validés par l’utilisateur. Dépôt `67646-code/ESI-Examens-2027` créé et caractère privé vérifié. Calendrier présent dans `SUIVI.md`, inclus au manifeste, lien direct dans README. Publier les 43 fichiers uniquement, vérifier le contenu distant et conserver le reçu de vérification dans `collecte-locale/`. Ne pas redemander les validations acquises. Le manifeste inclut seulement documentation, relevés et références, aucun original ni contexte de navigation.
 2. **OMA et Physique** : conserver le dernier TD restant pour chaque UE, sans attribuer un numéro ou déduire une exclusion. OMA : modalités identiques à ECTS confirmées, 33+66 conservés sans normalisation. Physique : validation et périmètre depuis novembre acquis ; intégrer les précisions du dernier TD après la séance.
-3. Compléter le support signaux EXP2 s’il est disponible.
+3. Compléter le support signaux EXP2 et les documents préparatoires annoncés par NVS s’ils sont disponibles.
 4. Compléter l’analyse des trois anciens pratiques Réseaux si un moyen de lecture conforme devient disponible. Les activités de labo ne les remplacent pas. Une installation ou simulation n’est pas autorisée par la seule présence des fichiers.
 5. Résoudre les inconnues à partir de nouvelles sources, sans répéter les questions auxquelles l’utilisateur a déjà répondu « je ne sais pas ».
 6. Revue transversale préparée : échéances, compétences, recoupements et compléments dans `REVUE.md`. Contenu du dépôt limité à la liste du manifeste ; bruts, captures, traces de session, fichiers d’environnement exclus. Aucune autorisation de redistribution des cours déduite du caractère privé. Après toute modification, actualiser les empreintes du manifeste avant publication.
