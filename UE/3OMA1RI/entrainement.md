@@ -4,6 +4,8 @@ Exercices et questions de préparation proposés à partir du cours et des TD, *
 
 L’utilisateur confirme des modalités identiques à la fiche ECTS : **oral + machine, 33/100 théorie et 66/100 laboratoire**, sans normaliser le total publié de 99/100. Il reste le dernier TD ; le fait qu’un TD soit déjà publié ne signifie pas qu’il a été réalisé en classe. Les documents autorisés ne sont pas précisés dans les sources. Les références de pages ci-dessous concernent les PDF locaux retenus.
 
+D'après [CLG, 3 novembre](https://poesi.esi-bru.be/mod/forum/discuss.php?d=83#p89), les deux questions sont tirées au hasard : une de théorie cours/labos (33/100) et une sur les exercices Python (66/100). Alimenter le dépôt Python attribué ; être capable d'expliquer chaque exercice sans se contenter de reproduire le code. Entraînement proposé : tirages au sort simulés de questions orales et d'exercices, sans exécution par l'agent sans autorisation.
+
 ## Relier calcul, code et interprétation
 
 Pour chaque exercice, préparer cinq éléments : les données et leurs unités, les hypothèses, le raisonnement mathématique, le rôle des lignes de code et le résultat qualitatif attendu. Expliquer comment on pourrait vérifier le résultat sans prendre l’affichage d’une courbe pour une preuve.
