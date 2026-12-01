@@ -8,8 +8,12 @@ Première analyse validée par l’utilisateur le 1er décembre 2026, avec les p
 - **Écrit, 100 %**, en première comme en seconde session ; théorie et structures de code des laboratoires. Aucune pondération par chapitre disponible dans les sources consultées. Même source, rubrique modalités.
 - Calendrier : **lundi 4 janvier 2027, 13 h 30–15 h 30**, événement 1591 du [calendrier](https://poesi.esi-bru.be/calendar/view.php?view=month&time=1798758000). Plage affichée à revérifier avant l'épreuve.
 - L'[introduction](https://poesi.esi-bru.be/mod/resource/view.php?id=1418), diapositives 18–19, annonce un écrit fondé sur la compréhension et des mises en situation. Elle décrit les réponses attendues : affichage exact, schéma des tables, contenu de fichier, justification, structure de code et explication d'un comportement.
-- **Aucun ancien sujet identifié dans le périmètre consulté** : page du cours, sections de supports et dossiers NVS/MBA. Pas de fréquence historique calculable, ni de types d'exercices historiquement récurrents démontrés. Le forum d'annonces n'a pas été consulté.
+- **Aucun ancien sujet identifié dans le périmètre consulté** : page du cours, sections de supports et dossiers NVS/MBA. Pas de fréquence historique calculable, ni de types d'exercices historiquement récurrents démontrés. Le forum n'a pas été parcouru directement lors de la collecte ; une annonce NVS a ensuite été retrouvée par Gmail.
 - Les laboratoires contiennent des exemples résolus et des squelettes à compléter. Ce ne sont pas des corrigés d'examens.
+
+## Préparation annoncée le 1er décembre
+
+[NVS et MBA](https://poesi.esi-bru.be/mod/forum/discuss.php?d=136#p143) organisent une séance de révision mardi **8 décembre, 12 h 45–13 h 45, auditoire 004**. Un ou plusieurs documents préparatoires sont annoncés sur poESI d'ici la fin de la semaine du 1er décembre. Leur disponibilité et contenu restent à vérifier ; ils ne sont pas encore des sujets analysés. Cette annonce complète la lacune documentaire sans établir de fréquences historiques.
 
 ## Priorités proposées
 
