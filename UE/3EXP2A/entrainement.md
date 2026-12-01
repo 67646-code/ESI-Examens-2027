@@ -2,6 +2,8 @@
 
 Sélection fondée sur les modalités et supports actuels, sans ancien sujet disponible. Aucun exercice, script, test ou benchmark n'a été exécuté. Les productions proposées se font sur papier ; elles ne sont pas des sujets d'examen authentiques.
 
+Complément du 1er décembre : [NVS/MBA](https://poesi.esi-bru.be/mod/forum/discuss.php?d=136#p143) annoncent une séance le 8 décembre de 12 h 45 à 13 h 45 (004) et des documents préparatoires d'ici la fin de la semaine. Compléter cette sélection après lecture des nouveaux documents, sans supposer leur contenu.
+
 Les pages « PDF » sont les positions physiques du fichier, à partir de 1. Les diapositives correspondent aux numéros imprimés dans les supports de théorie, qui comportent parfois des pages de notes supplémentaires.
 
 | Ordre | Source officielle | Travail proposé et production attendue |
