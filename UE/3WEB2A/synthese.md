@@ -10,9 +10,11 @@ Analyse validée par l’utilisateur le 1er décembre 2026. SRE observé au labo
 - Internet bloqué ; stockage USB interdit ; fichiers préparés sur **Z: consultables en lecture seule**. Supports, références et extensions VSCode fournis sur le réseau de l'école. Le projet de départ est à copier sur C:, puis à remettre en archive à l'endroit désigné et à faire confirmer comme reçu. Ce sont les consignes observées, aucune de ces actions n'a été exécutée ici.
 - Les projets de départ des blancs fixent **Java 17 et Spring Boot 3.5.1** dans leur `pom.xml`. Les sujets interdisent de changer ces versions, les propriétés fournies ou la structure imposée par `data.sql`. Ne pas remplacer ces projets par un projet généré avec les versions du moment.
 
+L'[annonce de l'équipe du 23 novembre](https://poesi.esi-bru.be/mod/forum/discuss.php?d=116#p122), retrouvée via Gmail, confirme ces modalités et précise que **Git est bloqué** également. Préparer les fichiers personnels sur Z: en lecture seule ; ressources et extensions via eCours, remise via eCasier. [Guide VSCode hors ligne](https://poesi.esi-bru.be/mod/page/view.php?id=2101) et [ressources d'examen](https://poesi.esi-bru.be/course/section.php?id=175). Les deux blancs seront abordés durant les laboratoires restants.
+
 ## Corpus et barèmes disponibles
 
-Deux **examens blancs**, datés du **20 novembre 2026** : [STIB](https://poesi.esi-bru.be/mod/resource/view.php?id=2086) et [Assignment](https://poesi.esi-bru.be/mod/resource/view.php?id=2085), accompagnés de projets de départ. Aucun ancien examen réel ni corrigé d'examen identifié dans le périmètre inspecté. Le forum d'annonces n'a pas été exploré.
+Deux **examens blancs**, datés du **20 novembre 2026** : [STIB](https://poesi.esi-bru.be/mod/resource/view.php?id=2086) et [Assignment](https://poesi.esi-bru.be/mod/resource/view.php?id=2085), accompagnés de projets de départ. Aucun ancien examen réel ni corrigé d'examen identifié dans le périmètre inspecté. Le forum n'a pas été parcouru directement lors de la collecte initiale ; annonce du 23 novembre retrouvée ensuite via Gmail.
 
 Le tableau suivant compte les blocs présents dans ces deux blancs. Ce petit corpus fourni pour l'entraînement ne permet pas de prédire le sujet de janvier. Les points sont ceux de chaque bloc complet ; aucune sous-pondération n'est inventée.
 
